@@ -12,7 +12,7 @@ import UIKit
     public static let shared = AppUpdater()
     
     public class func versionAndDownloadUrl() -> (version: String, downloadUrl: String)? {
-        guard let identifier = Bundle.main.object(forInfoDictionaryKey: "CFBundleIdentifier") as? String, let url = URL(string: "http://itunes.apple.com/lookup?bundleId=\(identifier)") else { return nil
+        guard let identifier = Bundle.main.object(forInfoDictionaryKey: "CFBundleIdentifier") as? String, let url = URL(string: "https://itunes.apple.com/lookup?bundleId=\(identifier)") else { return nil
         }
         
         guard
